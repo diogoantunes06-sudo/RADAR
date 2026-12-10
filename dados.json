@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-09 22:54",
+ "atualizado_em": "2026-12-10 08:20",
  "selic": 13.75,
  "fonte_selic": "Banco Central",
  "cdi_liquido": 11.6,
@@ -12,9 +12,9 @@
  "analise_coletada_em": "2026-10-26",
  "resumo": {
   "n_ativos": 46,
-  "em_alta": 11,
+  "em_alta": 12,
   "em_baixa": 20,
-  "var_media_pct": -0.25
+  "var_media_pct": -0.22
  },
  "falhas": [],
  "ativos": [
@@ -1571,7 +1571,7 @@
    "ticker": "KFOF11",
    "tipo": "fii",
    "preco": 73.4,
-   "var_dia_pct": -0.0,
+   "var_dia_pct": 1.3,
    "min52": 69.84,
    "max52": 87.1,
    "proventos_12m": 9.6,
@@ -1871,9 +1871,13 @@
    "var_dia_pct": 0.0,
    "min52": 64.19,
    "max52": 83.59,
-   "proventos_12m": 9.8606,
-   "dy": 14.73,
+   "proventos_12m": 10.8038,
+   "dy": 16.14,
    "ultimos_proventos": [
+    {
+     "data": "2026-12-08",
+     "valor": 0.9432
+    },
     {
      "data": "2026-11-10",
      "valor": 0.7636
@@ -1893,10 +1897,6 @@
     {
      "data": "2026-07-08",
      "valor": 1.0759
-    },
-    {
-     "data": "2026-06-09",
-     "valor": 1.118
     }
    ],
    "fonte_cotacao": "Yahoo Finance",
@@ -1904,14 +1904,14 @@
     "rende acima do CDI",
     "abaixo do VP"
    ],
-   "preco_teto": 84.99,
-   "margem_teto_pct": 26.9,
+   "preco_teto": 93.12,
+   "margem_teto_pct": 39.1,
    "teto_nome": "CDI líquido",
    "segmento": "Papel: CRI",
    "grupo": "Papel (recebíveis)",
    "vp_cota": 86.48,
    "pvp": 0.77,
-   "dy_vs_cdi": 1.27
+   "dy_vs_cdi": 1.39
   },
   {
    "nome": "TRX Real Estate",
