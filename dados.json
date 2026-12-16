@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-16 07:13",
+ "atualizado_em": "2026-12-16 17:32",
  "selic": 13.75,
  "fonte_selic": "Banco Central",
  "cdi_liquido": 11.6,
@@ -12,9 +12,9 @@
  "analise_coletada_em": "2026-10-26",
  "resumo": {
   "n_ativos": 46,
-  "em_alta": 6,
-  "em_baixa": 24,
-  "var_media_pct": -0.49
+  "em_alta": 18,
+  "em_baixa": 10,
+  "var_media_pct": -0.03
  },
  "falhas": [],
  "ativos": [
@@ -22,8 +22,8 @@
    "nome": "Ambev",
    "ticker": "ABEV3",
    "tipo": "acao",
-   "preco": 15.57,
-   "var_dia_pct": 0.2,
+   "preco": 15.55,
+   "var_dia_pct": -0.1,
    "min52": 13.12,
    "max52": 16.95,
    "proventos_12m": 0.8464,
@@ -47,7 +47,7 @@
     "abaixo do alvo"
    ],
    "preco_teto": 14.11,
-   "margem_teto_pct": -9.4,
+   "margem_teto_pct": -9.3,
    "teto_nome": "Bazin (6%)",
    "alvo_medio": 16.83,
    "alvo_min": 13.13,
@@ -57,22 +57,22 @@
    "data_alvo": "out/2026",
    "lpa": 1.05,
    "vpa": 5.7,
-   "potencial_pct": 8.1,
+   "potencial_pct": 8.2,
    "grupo": "Consumo",
    "graham": 11.6,
-   "pl": 14.83,
+   "pl": 14.81,
    "pvp": 2.73
   },
   {
    "nome": "B3",
    "ticker": "B3SA3",
    "tipo": "acao",
-   "preco": 14.66,
-   "var_dia_pct": -0.2,
+   "preco": 15.1,
+   "var_dia_pct": 3.0,
    "min52": 13.24,
    "max52": 23.71,
    "proventos_12m": 0.9026,
-   "dy": 6.16,
+   "dy": 5.98,
    "ultimos_proventos": [
     {
      "data": "2026-09-23",
@@ -93,11 +93,10 @@
    ],
    "fonte_cotacao": "Yahoo Finance",
    "sinais": [
-    "abaixo do alvo",
-    "abaixo do teto"
+    "abaixo do alvo"
    ],
    "preco_teto": 15.04,
-   "margem_teto_pct": 2.6,
+   "margem_teto_pct": -0.4,
    "teto_nome": "Bazin (6%)",
    "alvo_medio": 23.46,
    "alvo_min": 16.16,
@@ -107,22 +106,22 @@
    "data_alvo": "out/2026",
    "lpa": 1.06,
    "vpa": 3.71,
-   "potencial_pct": 60.0,
+   "potencial_pct": 55.4,
    "grupo": "Bancos",
    "graham": 9.41,
-   "pl": 13.83,
-   "pvp": 3.95
+   "pl": 14.25,
+   "pvp": 4.07
   },
   {
    "nome": "Banco do Brasil",
    "ticker": "BBAS3",
    "tipo": "acao",
-   "preco": 14.93,
-   "var_dia_pct": -0.9,
+   "preco": 15.32,
+   "var_dia_pct": 2.6,
    "min52": 14.12,
    "max52": 27.58,
    "proventos_12m": 0.5372,
-   "dy": 3.6,
+   "dy": 3.51,
    "ultimos_proventos": [
     {
      "data": "2026-09-02",
@@ -146,7 +145,7 @@
     "abaixo do alvo"
    ],
    "preco_teto": 8.95,
-   "margem_teto_pct": -40.0,
+   "margem_teto_pct": -41.6,
    "teto_nome": "Bazin (6%)",
    "alvo_medio": 23.46,
    "alvo_min": 19.7,
@@ -156,22 +155,22 @@
    "data_alvo": "out/2026",
    "lpa": 2.68,
    "vpa": 32.47,
-   "potencial_pct": 57.1,
+   "potencial_pct": 53.1,
    "grupo": "Bancos",
    "graham": 44.25,
-   "pl": 5.57,
-   "pvp": 0.46
+   "pl": 5.72,
+   "pvp": 0.47
   },
   {
    "nome": "Bradesco",
    "ticker": "BBDC4",
    "tipo": "acao",
-   "preco": 13.49,
-   "var_dia_pct": -0.9,
+   "preco": 13.85,
+   "var_dia_pct": 2.7,
    "min52": 13.49,
    "max52": 22.8,
    "proventos_12m": 1.6124,
-   "dy": 11.95,
+   "dy": 11.64,
    "ultimos_proventos": [
     {
      "data": "2026-12-02",
@@ -204,7 +203,7 @@
     "abaixo do teto"
    ],
    "preco_teto": 26.87,
-   "margem_teto_pct": 99.2,
+   "margem_teto_pct": 94.0,
    "teto_nome": "Bazin (6%)",
    "alvo_medio": 22.4,
    "alvo_min": 16.16,
@@ -214,22 +213,22 @@
    "data_alvo": "out/2026",
    "lpa": 2.36,
    "vpa": 17.42,
-   "potencial_pct": 66.0,
+   "potencial_pct": 61.7,
    "grupo": "Bancos",
    "graham": 30.41,
-   "pl": 5.72,
-   "pvp": 0.77
+   "pl": 5.87,
+   "pvp": 0.8
   },
   {
    "nome": "BB Seguridade",
    "ticker": "BBSE3",
    "tipo": "acao",
-   "preco": 34.56,
+   "preco": 35.47,
    "var_dia_pct": -0.0,
    "min52": 33.49,
    "max52": 43.68,
    "proventos_12m": 4.5901,
-   "dy": 13.28,
+   "dy": 12.94,
    "ultimos_proventos": [
     {
      "data": "2026-08-07",
@@ -246,7 +245,7 @@
     "abaixo do teto"
    ],
    "preco_teto": 76.5,
-   "margem_teto_pct": 121.4,
+   "margem_teto_pct": 115.7,
    "teto_nome": "Bazin (6%)",
    "alvo_medio": 37.74,
    "alvo_min": 31.31,
@@ -256,22 +255,22 @@
    "data_alvo": "out/2026",
    "lpa": 4.73,
    "vpa": 5.61,
-   "potencial_pct": 9.2,
+   "potencial_pct": 6.4,
    "grupo": "Seguros",
    "graham": 24.43,
-   "pl": 7.31,
-   "pvp": 6.16
+   "pl": 7.5,
+   "pvp": 6.32
   },
   {
    "nome": "BR Partners",
    "ticker": "BRBI11",
    "tipo": "acao",
-   "preco": 9.13,
-   "var_dia_pct": -0.8,
-   "min52": 9.13,
+   "preco": 9.11,
+   "var_dia_pct": -0.2,
+   "min52": 9.11,
    "max52": 21.25,
    "proventos_12m": 0.48,
-   "dy": 5.26,
+   "dy": 5.27,
    "ultimos_proventos": [
     {
      "data": "2026-11-13",
@@ -291,7 +290,7 @@
     "abaixo do alvo"
    ],
    "preco_teto": 8.0,
-   "margem_teto_pct": -12.4,
+   "margem_teto_pct": -12.2,
    "teto_nome": "Bazin (6%)",
    "alvo_medio": 22.8,
    "alvo_min": 20.0,
@@ -301,22 +300,22 @@
    "data_alvo": "set/2026",
    "lpa": 1.52,
    "vpa": 7.71,
-   "potencial_pct": 149.7,
+   "potencial_pct": 150.3,
    "grupo": "Bancos",
    "graham": 16.24,
-   "pl": 6.01,
+   "pl": 5.99,
    "pvp": 1.18
   },
   {
    "nome": "Cemig",
    "ticker": "CMIG4",
    "tipo": "acao",
-   "preco": 11.11,
+   "preco": 11.16,
    "var_dia_pct": 0.5,
    "min52": 9.86,
    "max52": 13.81,
    "proventos_12m": 1.1394,
-   "dy": 10.26,
+   "dy": 10.21,
    "ultimos_proventos": [
     {
      "data": "2026-09-23",
@@ -349,7 +348,7 @@
     "abaixo do teto"
    ],
    "preco_teto": 18.99,
-   "margem_teto_pct": 70.9,
+   "margem_teto_pct": 70.2,
    "teto_nome": "Bazin (6%)",
    "alvo_medio": 12.24,
    "alvo_min": 10.0,
@@ -359,22 +358,22 @@
    "data_alvo": "out/2026",
    "lpa": 1.61,
    "vpa": 10.2,
-   "potencial_pct": 10.2,
+   "potencial_pct": 9.7,
    "grupo": "Energia elétrica",
    "graham": 19.22,
-   "pl": 6.9,
+   "pl": 6.93,
    "pvp": 1.09
   },
   {
    "nome": "CPFL Energia",
    "ticker": "CPFE3",
    "tipo": "acao",
-   "preco": 41.99,
-   "var_dia_pct": -0.0,
+   "preco": 42.44,
+   "var_dia_pct": 0.0,
    "min52": 40.99,
    "max52": 56.48,
    "proventos_12m": 3.7315,
-   "dy": 8.89,
+   "dy": 8.79,
    "ultimos_proventos": [
     {
      "data": "2026-04-30",
@@ -387,7 +386,7 @@
     "abaixo do teto"
    ],
    "preco_teto": 62.19,
-   "margem_teto_pct": 48.1,
+   "margem_teto_pct": 46.5,
    "teto_nome": "Bazin (6%)",
    "alvo_medio": 49.98,
    "alvo_min": 40.4,
@@ -397,22 +396,22 @@
    "data_alvo": "out/2026",
    "lpa": 5.21,
    "vpa": 19.72,
-   "potencial_pct": 19.0,
+   "potencial_pct": 17.8,
    "grupo": "Energia elétrica",
    "graham": 48.08,
-   "pl": 8.06,
-   "pvp": 2.13
+   "pl": 8.15,
+   "pvp": 2.15
   },
   {
    "nome": "Copasa",
    "ticker": "CSMG3",
    "tipo": "acao",
-   "preco": 64.0,
-   "var_dia_pct": 0.8,
+   "preco": 64.38,
+   "var_dia_pct": 0.0,
    "min52": 42.54,
    "max52": 67.45,
    "proventos_12m": 1.9932,
-   "dy": 3.11,
+   "dy": 3.1,
    "ultimos_proventos": [
     {
      "data": "2026-09-22",
@@ -444,7 +443,7 @@
     "abaixo do alvo"
    ],
    "preco_teto": 33.22,
-   "margem_teto_pct": -48.1,
+   "margem_teto_pct": -48.4,
    "teto_nome": "Bazin (6%)",
    "alvo_medio": 83.65,
    "alvo_min": 79.0,
@@ -454,22 +453,22 @@
    "data_alvo": "14/07/2026",
    "lpa": 3.4,
    "vpa": 23.28,
-   "potencial_pct": 30.7,
+   "potencial_pct": 29.9,
    "grupo": "Saneamento",
    "graham": 42.2,
-   "pl": 18.82,
-   "pvp": 2.75
+   "pl": 18.94,
+   "pvp": 2.77
   },
   {
    "nome": "Caixa Seguridade",
    "ticker": "CXSE3",
    "tipo": "acao",
-   "preco": 18.14,
-   "var_dia_pct": -1.4,
+   "preco": 18.74,
+   "var_dia_pct": 3.3,
    "min52": 15.77,
    "max52": 22.44,
    "proventos_12m": 1.3821,
-   "dy": 7.62,
+   "dy": 7.38,
    "ultimos_proventos": [
     {
      "data": "2026-11-04",
@@ -494,7 +493,7 @@
     "abaixo do teto"
    ],
    "preco_teto": 23.04,
-   "margem_teto_pct": 27.0,
+   "margem_teto_pct": 22.9,
    "teto_nome": "Bazin (6%)",
    "alvo_medio": 21.42,
    "alvo_min": 16.16,
@@ -504,22 +503,22 @@
    "data_alvo": "out/2026",
    "lpa": 1.51,
    "vpa": 4.6,
-   "potencial_pct": 18.1,
+   "potencial_pct": 14.3,
    "grupo": "Seguros",
    "graham": 12.5,
-   "pl": 12.01,
-   "pvp": 3.94
+   "pl": 12.41,
+   "pvp": 4.07
   },
   {
    "nome": "Engie Brasil",
    "ticker": "EGIE3",
    "tipo": "acao",
-   "preco": 25.47,
-   "var_dia_pct": 0.4,
+   "preco": 25.78,
+   "var_dia_pct": 1.2,
    "min52": 24.71,
    "max52": 38.41,
    "proventos_12m": 1.1156,
-   "dy": 4.38,
+   "dy": 4.33,
    "ultimos_proventos": [
     {
      "data": "2026-08-21",
@@ -539,7 +538,7 @@
     "abaixo do alvo"
    ],
    "preco_teto": 18.59,
-   "margem_teto_pct": -27.0,
+   "margem_teto_pct": -27.9,
    "teto_nome": "Bazin (6%)",
    "alvo_medio": 41.36,
    "alvo_min": 34.26,
@@ -549,22 +548,22 @@
    "data_alvo": "out/2026",
    "lpa": 2.8,
    "vpa": 10.6,
-   "potencial_pct": 62.4,
+   "potencial_pct": 60.4,
    "grupo": "Energia elétrica",
    "graham": 25.84,
-   "pl": 9.1,
-   "pvp": 2.4
+   "pl": 9.21,
+   "pvp": 2.43
   },
   {
    "nome": "Metalúrgica Gerdau",
    "ticker": "GOAU4",
    "tipo": "acao",
-   "preco": 10.59,
-   "var_dia_pct": -0.4,
+   "preco": 10.63,
+   "var_dia_pct": 0.4,
    "min52": 7.82,
    "max52": 11.97,
    "proventos_12m": 0.4,
-   "dy": 3.78,
+   "dy": 3.76,
    "ultimos_proventos": [
     {
      "data": "2026-11-11",
@@ -588,7 +587,7 @@
     "abaixo do alvo"
    ],
    "preco_teto": 6.67,
-   "margem_teto_pct": -37.0,
+   "margem_teto_pct": -37.3,
    "teto_nome": "Bazin (6%)",
    "alvo_medio": 13.06,
    "alvo_min": 10.4,
@@ -598,22 +597,22 @@
    "data_alvo": "out/2026",
    "lpa": 0.6,
    "vpa": 14.54,
-   "potencial_pct": 23.3,
+   "potencial_pct": 22.9,
    "grupo": "Siderurgia e papel",
    "graham": 14.01,
-   "pl": 17.65,
+   "pl": 17.72,
    "pvp": 0.73
   },
   {
    "nome": "ISA Energia",
    "ticker": "ISAE4",
    "tipo": "acao",
-   "preco": 25.72,
-   "var_dia_pct": 0.0,
+   "preco": 25.87,
+   "var_dia_pct": 0.6,
    "min52": 24.76,
    "max52": 31.77,
    "proventos_12m": 2.27,
-   "dy": 8.83,
+   "dy": 8.77,
    "ultimos_proventos": [
     {
      "data": "2026-12-11",
@@ -646,7 +645,7 @@
     "abaixo do teto"
    ],
    "preco_teto": 37.83,
-   "margem_teto_pct": 47.1,
+   "margem_teto_pct": 46.2,
    "teto_nome": "Bazin (6%)",
    "alvo_medio": 31.77,
    "alvo_min": 27.2,
@@ -656,22 +655,22 @@
    "data_alvo": "out/2026",
    "lpa": 4.01,
    "vpa": 31.51,
-   "potencial_pct": 23.5,
+   "potencial_pct": 22.8,
    "grupo": "Energia elétrica",
    "graham": 53.32,
-   "pl": 6.41,
+   "pl": 6.45,
    "pvp": 0.82
   },
   {
    "nome": "Itaúsa",
    "ticker": "ITSA4",
    "tipo": "acao",
-   "preco": 12.43,
-   "var_dia_pct": -1.6,
+   "preco": 12.68,
+   "var_dia_pct": 2.0,
    "min52": 11.3,
    "max52": 16.54,
    "proventos_12m": 0.351,
-   "dy": 2.82,
+   "dy": 2.77,
    "ultimos_proventos": [
     {
      "data": "2026-12-01",
@@ -703,7 +702,7 @@
     "abaixo do alvo"
    ],
    "preco_teto": 5.85,
-   "margem_teto_pct": -52.9,
+   "margem_teto_pct": -53.9,
    "teto_nome": "Bazin (6%)",
    "alvo_medio": 17.85,
    "alvo_min": 16.46,
@@ -713,22 +712,22 @@
    "data_alvo": "out/2026",
    "lpa": 1.62,
    "vpa": 8.36,
-   "potencial_pct": 43.6,
+   "potencial_pct": 40.8,
    "grupo": "Bancos",
    "graham": 17.46,
-   "pl": 7.67,
-   "pvp": 1.49
+   "pl": 7.83,
+   "pvp": 1.52
   },
   {
    "nome": "Itaú Unibanco",
    "ticker": "ITUB4",
    "tipo": "acao",
-   "preco": 37.61,
-   "var_dia_pct": -1.9,
+   "preco": 38.08,
+   "var_dia_pct": -0.0,
    "min52": 37.51,
    "max52": 50.47,
    "proventos_12m": 0.9289,
-   "dy": 2.47,
+   "dy": 2.44,
    "ultimos_proventos": [
     {
      "data": "2026-12-01",
@@ -760,7 +759,7 @@
     "abaixo do alvo"
    ],
    "preco_teto": 15.48,
-   "margem_teto_pct": -58.8,
+   "margem_teto_pct": -59.3,
    "teto_nome": "Bazin (6%)",
    "alvo_medio": 50.56,
    "alvo_min": 46.46,
@@ -770,22 +769,22 @@
    "data_alvo": "out/2026",
    "lpa": 4.25,
    "vpa": 19.75,
-   "potencial_pct": 34.4,
+   "potencial_pct": 32.8,
    "grupo": "Bancos",
    "graham": 43.46,
-   "pl": 8.85,
-   "pvp": 1.9
+   "pl": 8.96,
+   "pvp": 1.93
   },
   {
    "nome": "Klabin",
    "ticker": "KLBN4",
    "tipo": "acao",
-   "preco": 2.74,
-   "var_dia_pct": -0.4,
+   "preco": 2.77,
+   "var_dia_pct": 1.1,
    "min52": 2.74,
    "max52": 4.18,
    "proventos_12m": 0.1806,
-   "dy": 6.59,
+   "dy": 6.52,
    "ultimos_proventos": [
     {
      "data": "2025-12-16",
@@ -798,7 +797,7 @@
     "abaixo do teto"
    ],
    "preco_teto": 3.01,
-   "margem_teto_pct": 9.8,
+   "margem_teto_pct": 8.7,
    "teto_nome": "Bazin (6%)",
    "alvo_medio": 4.28,
    "alvo_min": null,
@@ -808,22 +807,22 @@
    "data_alvo": "19/10/2026",
    "lpa": 0.09,
    "vpa": 1.52,
-   "potencial_pct": 56.2,
+   "potencial_pct": 54.5,
    "grupo": "Siderurgia e papel",
    "graham": 1.75,
-   "pl": 30.44,
-   "pvp": 1.8
+   "pl": 30.78,
+   "pvp": 1.82
   },
   {
    "nome": "Petrobras",
    "ticker": "PETR4",
    "tipo": "acao",
-   "preco": 39.04,
-   "var_dia_pct": -1.3,
+   "preco": 39.31,
+   "var_dia_pct": -0.0,
    "min52": 29.64,
    "max52": 59.68,
    "proventos_12m": 4.8747,
-   "dy": 12.49,
+   "dy": 12.4,
    "ultimos_proventos": [
     {
      "data": "2026-12-08",
@@ -852,7 +851,7 @@
     "abaixo do teto"
    ],
    "preco_teto": 81.25,
-   "margem_teto_pct": 108.1,
+   "margem_teto_pct": 106.7,
    "teto_nome": "Bazin (6%)",
    "alvo_medio": 58.9,
    "alvo_min": 55.0,
@@ -862,18 +861,18 @@
    "data_alvo": "out/2026",
    "lpa": 10.35,
    "vpa": 37.32,
-   "potencial_pct": 50.9,
+   "potencial_pct": 49.8,
    "grupo": "Petróleo e mineração",
    "graham": 93.22,
-   "pl": 3.77,
+   "pl": 3.8,
    "pvp": 1.05
   },
   {
    "nome": "PRIO",
    "ticker": "PRIO3",
    "tipo": "acao",
-   "preco": 54.33,
-   "var_dia_pct": -0.0,
+   "preco": 54.95,
+   "var_dia_pct": 1.1,
    "min52": 38.21,
    "max52": 73.8,
    "proventos_12m": 0,
@@ -895,19 +894,19 @@
    "potencial_pct": null,
    "grupo": "Petróleo e mineração",
    "graham": 56.78,
-   "pl": 12.26,
-   "pvp": 1.68
+   "pl": 12.4,
+   "pvp": 1.7
   },
   {
    "nome": "Porto Seguro",
    "ticker": "PSSA3",
    "tipo": "acao",
-   "preco": 40.25,
-   "var_dia_pct": -2.0,
+   "preco": 40.84,
+   "var_dia_pct": 1.5,
    "min52": 40.25,
    "max52": 55.45,
    "proventos_12m": 2.9995,
-   "dy": 7.45,
+   "dy": 7.34,
    "ultimos_proventos": [
     {
      "data": "2026-09-24",
@@ -936,7 +935,7 @@
     "abaixo do teto"
    ],
    "preco_teto": 49.99,
-   "margem_teto_pct": 24.2,
+   "margem_teto_pct": 22.4,
    "teto_nome": "Bazin (6%)",
    "alvo_medio": 57.12,
    "alvo_min": 42.42,
@@ -946,22 +945,22 @@
    "data_alvo": "out/2026",
    "lpa": 5.7,
    "vpa": 24.94,
-   "potencial_pct": 41.9,
+   "potencial_pct": 39.9,
    "grupo": "Seguros",
    "graham": 56.56,
-   "pl": 7.06,
-   "pvp": 1.61
+   "pl": 7.16,
+   "pvp": 1.64
   },
   {
    "nome": "Raia Drogasil",
    "ticker": "RADL3",
    "tipo": "acao",
-   "preco": 15.97,
-   "var_dia_pct": 1.8,
+   "preco": 16.72,
+   "var_dia_pct": 4.7,
    "min52": 13.72,
    "max52": 27.0,
    "proventos_12m": 0.3878,
-   "dy": 2.43,
+   "dy": 2.32,
    "ultimos_proventos": [
     {
      "data": "2026-12-10",
@@ -985,7 +984,7 @@
     "abaixo do alvo"
    ],
    "preco_teto": 6.46,
-   "margem_teto_pct": -59.5,
+   "margem_teto_pct": -61.3,
    "teto_nome": "Bazin (6%)",
    "alvo_medio": 31.27,
    "alvo_min": 23.23,
@@ -995,22 +994,22 @@
    "data_alvo": "out/2026",
    "lpa": 0.77,
    "vpa": 4.16,
-   "potencial_pct": 95.8,
+   "potencial_pct": 87.0,
    "grupo": "Consumo",
    "graham": 8.49,
-   "pl": 20.74,
-   "pvp": 3.84
+   "pl": 21.71,
+   "pvp": 4.02
   },
   {
    "nome": "Sanepar",
    "ticker": "SAPR11",
    "tipo": "acao",
-   "preco": 34.14,
-   "var_dia_pct": 0.6,
+   "preco": 34.62,
+   "var_dia_pct": 0.0,
    "min52": 29.75,
    "max52": 47.9,
    "proventos_12m": 0.5524,
-   "dy": 1.62,
+   "dy": 1.6,
    "ultimos_proventos": [
     {
      "data": "2026-01-02",
@@ -1020,7 +1019,7 @@
    "fonte_cotacao": "Yahoo Finance",
    "sinais": [],
    "preco_teto": 9.21,
-   "margem_teto_pct": -73.0,
+   "margem_teto_pct": -73.4,
    "teto_nome": "Bazin (6%)",
    "alvo_medio": null,
    "alvo_min": null,
@@ -1037,12 +1036,12 @@
    "nome": "Suzano",
    "ticker": "SUZB3",
    "tipo": "acao",
-   "preco": 48.47,
-   "var_dia_pct": -0.0,
+   "preco": 47.78,
+   "var_dia_pct": 0.0,
    "min52": 39.68,
    "max52": 58.98,
    "proventos_12m": 2.0152,
-   "dy": 4.16,
+   "dy": 4.22,
    "ultimos_proventos": [
     {
      "data": "2026-12-14",
@@ -1062,7 +1061,7 @@
     "abaixo do alvo"
    ],
    "preco_teto": 33.59,
-   "margem_teto_pct": -30.7,
+   "margem_teto_pct": -29.7,
    "teto_nome": "Bazin (6%)",
    "alvo_medio": 65.69,
    "alvo_min": 53.53,
@@ -1072,22 +1071,22 @@
    "data_alvo": "out/2026",
    "lpa": 6.46,
    "vpa": 39.31,
-   "potencial_pct": 35.5,
+   "potencial_pct": 37.5,
    "grupo": "Siderurgia e papel",
    "graham": 75.59,
-   "pl": 7.5,
-   "pvp": 1.23
+   "pl": 7.4,
+   "pvp": 1.22
   },
   {
    "nome": "Taesa",
    "ticker": "TAEE11",
    "tipo": "acao",
-   "preco": 38.34,
-   "var_dia_pct": -0.7,
+   "preco": 38.75,
+   "var_dia_pct": 1.1,
    "min52": 36.91,
    "max52": 46.45,
    "proventos_12m": 3.1242,
-   "dy": 8.15,
+   "dy": 8.06,
    "ultimos_proventos": [
     {
      "data": "2026-11-17",
@@ -1112,7 +1111,7 @@
     "abaixo do teto"
    ],
    "preco_teto": 52.07,
-   "margem_teto_pct": 35.8,
+   "margem_teto_pct": 34.4,
    "teto_nome": "Bazin (6%)",
    "alvo_medio": 38.0,
    "alvo_min": null,
@@ -1122,22 +1121,22 @@
    "data_alvo": "08/01/2026",
    "lpa": 4.72,
    "vpa": 23.43,
-   "potencial_pct": -0.9,
+   "potencial_pct": -1.9,
    "grupo": "Energia elétrica",
    "graham": 49.88,
-   "pl": 8.12,
-   "pvp": 1.64
+   "pl": 8.21,
+   "pvp": 1.65
   },
   {
    "nome": "Vale",
    "ticker": "VALE3",
    "tipo": "acao",
-   "preco": 55.2,
-   "var_dia_pct": -0.5,
-   "min52": 55.19,
+   "preco": 54.7,
+   "var_dia_pct": -0.9,
+   "min52": 54.7,
    "max52": 90.09,
    "proventos_12m": 2.0307,
-   "dy": 3.68,
+   "dy": 3.71,
    "ultimos_proventos": [
     {
      "data": "2026-08-12",
@@ -1149,7 +1148,7 @@
     "abaixo do alvo"
    ],
    "preco_teto": 33.85,
-   "margem_teto_pct": -38.7,
+   "margem_teto_pct": -38.1,
    "teto_nome": "Bazin (6%)",
    "alvo_medio": 84.66,
    "alvo_min": 73.73,
@@ -1159,22 +1158,22 @@
    "data_alvo": "out/2026",
    "lpa": 2.34,
    "vpa": 44.3,
-   "potencial_pct": 53.4,
+   "potencial_pct": 54.8,
    "grupo": "Petróleo e mineração",
    "graham": 48.29,
-   "pl": 23.59,
-   "pvp": 1.25
+   "pl": 23.38,
+   "pvp": 1.23
   },
   {
    "nome": "Vivo",
    "ticker": "VIVT3",
    "tipo": "acao",
-   "preco": 34.96,
-   "var_dia_pct": -0.5,
+   "preco": 35.09,
+   "var_dia_pct": 0.4,
    "min52": 29.28,
    "max52": 43.18,
    "proventos_12m": 2.4628,
-   "dy": 7.04,
+   "dy": 7.02,
    "ultimos_proventos": [
     {
      "data": "2026-10-27",
@@ -1207,7 +1206,7 @@
     "abaixo do teto"
    ],
    "preco_teto": 41.05,
-   "margem_teto_pct": 17.4,
+   "margem_teto_pct": 17.0,
    "teto_nome": "Bazin (6%)",
    "alvo_medio": 38.25,
    "alvo_min": 31.31,
@@ -1217,22 +1216,22 @@
    "data_alvo": "out/2026",
    "lpa": 2.05,
    "vpa": 20.34,
-   "potencial_pct": 9.4,
+   "potencial_pct": 9.0,
    "grupo": "Telecom",
    "graham": 30.63,
-   "pl": 17.05,
-   "pvp": 1.72
+   "pl": 17.12,
+   "pvp": 1.73
   },
   {
    "nome": "WEG",
    "ticker": "WEGE3",
    "tipo": "acao",
-   "preco": 46.54,
-   "var_dia_pct": -1.8,
+   "preco": 46.9,
+   "var_dia_pct": -0.0,
    "min52": 41.78,
    "max52": 54.03,
    "proventos_12m": 1.5503,
-   "dy": 3.33,
+   "dy": 3.31,
    "ultimos_proventos": [
     {
      "data": "2026-09-21",
@@ -1256,7 +1255,7 @@
     "abaixo do alvo"
    ],
    "preco_teto": 25.84,
-   "margem_teto_pct": -44.5,
+   "margem_teto_pct": -44.9,
    "teto_nome": "Bazin (6%)",
    "alvo_medio": 53.04,
    "alvo_min": 40.4,
@@ -1266,22 +1265,22 @@
    "data_alvo": "out/2026",
    "lpa": 1.49,
    "vpa": 4.75,
-   "potencial_pct": 14.0,
+   "potencial_pct": 13.1,
    "grupo": "Indústria",
    "graham": 12.62,
-   "pl": 31.23,
-   "pvp": 9.8
+   "pl": 31.48,
+   "pvp": 9.87
   },
   {
    "nome": "BTG Pactual Logística",
    "ticker": "BTLG11",
    "tipo": "fii",
-   "preco": 95.01,
-   "var_dia_pct": -0.0,
+   "preco": 94.56,
+   "var_dia_pct": 0.0,
    "min52": 94.26,
    "max52": 105.1,
    "proventos_12m": 9.6507,
-   "dy": 10.16,
+   "dy": 10.21,
    "ultimos_proventos": [
     {
      "data": "2026-11-16",
@@ -1313,24 +1312,24 @@
     "abaixo do VP"
    ],
    "preco_teto": 83.18,
-   "margem_teto_pct": -12.5,
+   "margem_teto_pct": -12.0,
    "teto_nome": "CDI líquido",
    "segmento": "Tijolo: galpões",
    "grupo": "Galpões",
    "vp_cota": 107.04,
-   "pvp": 0.89,
+   "pvp": 0.88,
    "dy_vs_cdi": 0.88
   },
   {
    "nome": "Capitânia Securities",
    "ticker": "CPTS11",
    "tipo": "fii",
-   "preco": 6.4,
-   "var_dia_pct": -3.8,
+   "preco": 6.42,
+   "var_dia_pct": 0.3,
    "min52": 6.4,
    "max52": 8.17,
    "proventos_12m": 0.99,
-   "dy": 15.47,
+   "dy": 15.42,
    "ultimos_proventos": [
     {
      "data": "2026-11-17",
@@ -1363,7 +1362,7 @@
     "abaixo do VP"
    ],
    "preco_teto": 8.53,
-   "margem_teto_pct": 33.3,
+   "margem_teto_pct": 32.9,
    "teto_nome": "CDI líquido",
    "segmento": "Papel: CRI",
    "grupo": "Papel (recebíveis)",
@@ -1375,12 +1374,12 @@
    "nome": "Guardian Real Estate",
    "ticker": "GARE11",
    "tipo": "fii",
-   "preco": 7.69,
-   "var_dia_pct": -0.8,
-   "min52": 7.69,
+   "preco": 7.58,
+   "var_dia_pct": -1.4,
+   "min52": 7.58,
    "max52": 9.12,
    "proventos_12m": 0.996,
-   "dy": 12.95,
+   "dy": 13.14,
    "ultimos_proventos": [
     {
      "data": "2026-12-01",
@@ -1413,24 +1412,24 @@
     "abaixo do VP"
    ],
    "preco_teto": 8.58,
-   "margem_teto_pct": 11.6,
+   "margem_teto_pct": 13.3,
    "teto_nome": "CDI líquido",
    "segmento": "Tijolo: renda urbana",
    "grupo": "Renda urbana",
    "vp_cota": 9.07,
-   "pvp": 0.85,
-   "dy_vs_cdi": 1.12
+   "pvp": 0.84,
+   "dy_vs_cdi": 1.13
   },
   {
    "nome": "Pátria Log",
    "ticker": "HGLG11",
    "tipo": "fii",
-   "preco": 142.7,
-   "var_dia_pct": 0.0,
+   "preco": 147.25,
+   "var_dia_pct": 3.2,
    "min52": 139.75,
    "max52": 159.66,
    "proventos_12m": 13.55,
-   "dy": 9.5,
+   "dy": 9.2,
    "ultimos_proventos": [
     {
      "data": "2026-12-01",
@@ -1462,13 +1461,13 @@
     "abaixo do VP"
    ],
    "preco_teto": 116.79,
-   "margem_teto_pct": -18.2,
+   "margem_teto_pct": -20.7,
    "teto_nome": "CDI líquido",
    "segmento": "Tijolo: galpões",
    "grupo": "Galpões",
    "vp_cota": 166.43,
-   "pvp": 0.86,
-   "dy_vs_cdi": 0.82
+   "pvp": 0.88,
+   "dy_vs_cdi": 0.79
   },
   {
    "nome": "Pátria Escritórios",
@@ -1523,12 +1522,12 @@
    "nome": "Pátria Renda Urbana",
    "ticker": "HGRU11",
    "tipo": "fii",
-   "preco": 112.65,
+   "preco": 112.73,
    "var_dia_pct": -0.0,
    "min52": 111.3,
    "max52": 133.5,
    "proventos_12m": 11.8958,
-   "dy": 10.56,
+   "dy": 10.55,
    "ultimos_proventos": [
     {
      "data": "2026-12-01",
@@ -1560,7 +1559,7 @@
     "abaixo do VP"
    ],
    "preco_teto": 102.53,
-   "margem_teto_pct": -9.0,
+   "margem_teto_pct": -9.1,
    "teto_nome": "CDI líquido",
    "segmento": "Tijolo: renda urbana",
    "grupo": "Renda urbana",
@@ -1572,12 +1571,12 @@
    "nome": "Kinea Fundo de Fundos",
    "ticker": "KFOF11",
    "tipo": "fii",
-   "preco": 71.86,
-   "var_dia_pct": -0.8,
+   "preco": 71.7,
+   "var_dia_pct": 0.0,
    "min52": 69.84,
    "max52": 87.1,
    "proventos_12m": 9.6,
-   "dy": 13.36,
+   "dy": 13.39,
    "ultimos_proventos": [
     {
      "data": "2026-12-01",
@@ -1610,7 +1609,7 @@
     "abaixo do VP"
    ],
    "preco_teto": 82.74,
-   "margem_teto_pct": 15.1,
+   "margem_teto_pct": 15.4,
    "teto_nome": "CDI líquido",
    "segmento": "Fundo de fundos",
    "grupo": "Fundo de fundos",
@@ -1622,12 +1621,12 @@
    "nome": "Kinea Rendimentos Imobiliários",
    "ticker": "KNCR11",
    "tipo": "fii",
-   "preco": 100.19,
+   "preco": 100.55,
    "var_dia_pct": -0.0,
    "min52": 100.19,
    "max52": 108.56,
    "proventos_12m": 13.5737,
-   "dy": 13.55,
+   "dy": 13.5,
    "ultimos_proventos": [
     {
      "data": "2026-12-01",
@@ -1659,24 +1658,24 @@
     "rende acima do CDI"
    ],
    "preco_teto": 116.99,
-   "margem_teto_pct": 16.8,
+   "margem_teto_pct": 16.3,
    "teto_nome": "CDI líquido",
    "segmento": "Papel: CRI CDI",
    "grupo": "Papel (recebíveis)",
    "vp_cota": null,
    "pvp": null,
-   "dy_vs_cdi": 1.17
+   "dy_vs_cdi": 1.16
   },
   {
    "nome": "Kinea Índices de Preços",
    "ticker": "KNIP11",
    "tipo": "fii",
-   "preco": 84.85,
+   "preco": 85.1,
    "var_dia_pct": 0.0,
    "min52": 83.5,
    "max52": 94.8,
    "proventos_12m": 10.48,
-   "dy": 12.35,
+   "dy": 12.31,
    "ultimos_proventos": [
     {
      "data": "2026-12-01",
@@ -1709,7 +1708,7 @@
     "abaixo do VP"
    ],
    "preco_teto": 90.33,
-   "margem_teto_pct": 6.5,
+   "margem_teto_pct": 6.1,
    "teto_nome": "CDI líquido",
    "segmento": "Papel: CRI IPCA",
    "grupo": "Papel (recebíveis)",
@@ -1721,12 +1720,12 @@
    "nome": "Kinea Renda Imobiliária",
    "ticker": "KNRI11",
    "tipo": "fii",
-   "preco": 146.06,
-   "var_dia_pct": 0.0,
+   "preco": 147.1,
+   "var_dia_pct": -0.0,
    "min52": 140.5,
    "max52": 171.1,
    "proventos_12m": 13.41,
-   "dy": 9.18,
+   "dy": 9.12,
    "ultimos_proventos": [
     {
      "data": "2026-12-01",
@@ -1758,24 +1757,24 @@
     "abaixo do VP"
    ],
    "preco_teto": 115.58,
-   "margem_teto_pct": -20.9,
+   "margem_teto_pct": -21.4,
    "teto_nome": "CDI líquido",
    "segmento": "Tijolo: híbrido",
    "grupo": "Híbrido",
    "vp_cota": 163.38,
-   "pvp": 0.89,
+   "pvp": 0.9,
    "dy_vs_cdi": 0.79
   },
   {
    "nome": "Maxi Renda",
    "ticker": "MXRF11",
    "tipo": "fii",
-   "preco": 8.42,
-   "var_dia_pct": -1.5,
+   "preco": 8.4,
+   "var_dia_pct": -0.2,
    "min52": 8.32,
    "max52": 9.99,
    "proventos_12m": 1.1845,
-   "dy": 14.07,
+   "dy": 14.1,
    "ultimos_proventos": [
     {
      "data": "2026-12-01",
@@ -1808,24 +1807,24 @@
     "abaixo do VP"
    ],
    "preco_teto": 10.21,
-   "margem_teto_pct": 21.3,
+   "margem_teto_pct": 21.5,
    "teto_nome": "CDI líquido",
    "segmento": "Papel: CRI",
    "grupo": "Papel (recebíveis)",
    "vp_cota": 9.26,
    "pvp": 0.91,
-   "dy_vs_cdi": 1.21
+   "dy_vs_cdi": 1.22
   },
   {
    "nome": "VBI Prime Properties",
    "ticker": "PVBI11",
    "tipo": "fii",
-   "preco": 57.9,
-   "var_dia_pct": -0.0,
+   "preco": 57.86,
+   "var_dia_pct": -0.1,
    "min52": 56.3,
    "max52": 84.24,
    "proventos_12m": 4.83,
-   "dy": 8.34,
+   "dy": 8.35,
    "ultimos_proventos": [
     {
      "data": "2026-12-01",
@@ -1869,12 +1868,12 @@
    "nome": "REC Recebíveis",
    "ticker": "RECR11",
    "tipo": "fii",
-   "preco": 62.61,
-   "var_dia_pct": -1.1,
-   "min52": 62.61,
+   "preco": 51.23,
+   "var_dia_pct": -18.2,
+   "min52": 51.23,
    "max52": 83.59,
    "proventos_12m": 10.8038,
-   "dy": 17.26,
+   "dy": 21.09,
    "ultimos_proventos": [
     {
      "data": "2026-12-08",
@@ -1907,24 +1906,24 @@
     "abaixo do VP"
    ],
    "preco_teto": 93.12,
-   "margem_teto_pct": 48.7,
+   "margem_teto_pct": 81.8,
    "teto_nome": "CDI líquido",
    "segmento": "Papel: CRI",
    "grupo": "Papel (recebíveis)",
    "vp_cota": 86.48,
-   "pvp": 0.72,
-   "dy_vs_cdi": 1.49
+   "pvp": 0.59,
+   "dy_vs_cdi": 1.82
   },
   {
    "nome": "TRX Real Estate",
    "ticker": "TRXF11",
    "tipo": "fii",
-   "preco": 49.35,
-   "var_dia_pct": 0.0,
-   "min52": 49.35,
-   "max52": 98.99,
+   "preco": 48.24,
+   "var_dia_pct": -0.0,
+   "min52": 48.24,
+   "max52": 98.71,
    "proventos_12m": 11.8,
-   "dy": 23.91,
+   "dy": 24.46,
    "ultimos_proventos": [
     {
      "data": "2026-12-01",
@@ -1957,24 +1956,24 @@
     "abaixo do VP"
    ],
    "preco_teto": 101.7,
-   "margem_teto_pct": 106.1,
+   "margem_teto_pct": 110.8,
    "teto_nome": "CDI líquido",
    "segmento": "Tijolo: renda urbana",
    "grupo": "Renda urbana",
    "vp_cota": 95.75,
-   "pvp": 0.52,
-   "dy_vs_cdi": 2.06
+   "pvp": 0.5,
+   "dy_vs_cdi": 2.11
   },
   {
    "nome": "Vinci Shopping Centers",
    "ticker": "VISC11",
    "tipo": "fii",
-   "preco": 97.14,
-   "var_dia_pct": -0.4,
+   "preco": 97.64,
+   "var_dia_pct": 0.5,
    "min52": 93.7,
    "max52": 114.2,
    "proventos_12m": 10.05,
-   "dy": 10.35,
+   "dy": 10.29,
    "ultimos_proventos": [
     {
      "data": "2026-12-01",
@@ -2006,7 +2005,7 @@
     "abaixo do VP"
    ],
    "preco_teto": 86.62,
-   "margem_teto_pct": -10.8,
+   "margem_teto_pct": -11.3,
    "teto_nome": "CDI líquido",
    "segmento": "Tijolo: shoppings",
    "grupo": "Shoppings",
@@ -2018,12 +2017,12 @@
    "nome": "XP Log",
    "ticker": "XPLG11",
    "tipo": "fii",
-   "preco": 86.3,
-   "var_dia_pct": -0.0,
-   "min52": 86.0,
+   "preco": 81.5,
+   "var_dia_pct": -5.6,
+   "min52": 81.5,
    "max52": 105.88,
    "proventos_12m": 9.84,
-   "dy": 11.4,
+   "dy": 12.07,
    "ultimos_proventos": [
     {
      "data": "2026-12-01",
@@ -2052,27 +2051,28 @@
    ],
    "fonte_cotacao": "Yahoo Finance",
    "sinais": [
+    "rende acima do CDI",
     "abaixo do VP"
    ],
    "preco_teto": 84.81,
-   "margem_teto_pct": -1.7,
+   "margem_teto_pct": 4.1,
    "teto_nome": "CDI líquido",
    "segmento": "Tijolo: galpões",
    "grupo": "Galpões",
    "vp_cota": 105.03,
-   "pvp": 0.82,
-   "dy_vs_cdi": 0.98
+   "pvp": 0.78,
+   "dy_vs_cdi": 1.04
   },
   {
    "nome": "XP Malls",
    "ticker": "XPML11",
    "tipo": "fii",
-   "preco": 85.58,
-   "var_dia_pct": -0.0,
+   "preco": 86.28,
+   "var_dia_pct": 0.0,
    "min52": 1.06,
    "max52": 112.0,
    "proventos_12m": 10.9497,
-   "dy": 12.79,
+   "dy": 12.69,
    "ultimos_proventos": [
     {
      "data": "2026-11-18",
@@ -2105,24 +2105,24 @@
     "abaixo do VP"
    ],
    "preco_teto": 94.37,
-   "margem_teto_pct": 10.3,
+   "margem_teto_pct": 9.4,
    "teto_nome": "CDI líquido",
    "segmento": "Tijolo: shoppings",
    "grupo": "Shoppings",
    "vp_cota": 110.11,
    "pvp": 0.78,
-   "dy_vs_cdi": 1.1
+   "dy_vs_cdi": 1.09
   },
   {
    "nome": "Kinea Crédito Agro",
    "ticker": "KNCA11",
    "tipo": "fiagro",
-   "preco": 82.25,
-   "var_dia_pct": -1.2,
-   "min52": 82.25,
+   "preco": 81.4,
+   "var_dia_pct": -0.0,
+   "min52": 81.4,
    "max52": 100.09,
    "proventos_12m": 11.41,
-   "dy": 13.87,
+   "dy": 14.02,
    "ultimos_proventos": [
     {
      "data": "2026-12-01",
@@ -2155,24 +2155,24 @@
     "abaixo do VP"
    ],
    "preco_teto": 98.34,
-   "margem_teto_pct": 19.6,
+   "margem_teto_pct": 20.8,
    "teto_nome": "CDI líquido",
    "segmento": "Fiagro: CRA",
    "grupo": "Recebíveis do agro (CRA)",
    "vp_cota": 100.22,
-   "pvp": 0.82,
-   "dy_vs_cdi": 1.2
+   "pvp": 0.81,
+   "dy_vs_cdi": 1.21
   },
   {
    "nome": "Suno Fazendas",
    "ticker": "SNFZ11",
    "tipo": "fiagro",
-   "preco": 9.04,
-   "var_dia_pct": -0.1,
-   "min52": 8.79,
+   "preco": 8.76,
+   "var_dia_pct": -3.1,
+   "min52": 8.76,
    "max52": 10.1,
    "proventos_12m": 1.2,
-   "dy": 13.27,
+   "dy": 13.7,
    "ultimos_proventos": [
     {
      "data": "2026-11-16",
@@ -2205,24 +2205,24 @@
     "abaixo do VP"
    ],
    "preco_teto": 10.34,
-   "margem_teto_pct": 14.4,
+   "margem_teto_pct": 18.1,
    "teto_nome": "CDI líquido",
    "segmento": "Fiagro: terras",
    "grupo": "Terras agrícolas",
    "vp_cota": 10.04,
-   "pvp": 0.9,
-   "dy_vs_cdi": 1.14
+   "pvp": 0.87,
+   "dy_vs_cdi": 1.18
   },
   {
    "nome": "Valora CRA",
    "ticker": "VGIA11",
    "tipo": "fiagro",
-   "preco": 7.9,
+   "preco": 7.75,
    "var_dia_pct": -1.9,
    "min52": 7.5,
    "max52": 10.33,
    "proventos_12m": 1.58,
-   "dy": 20.0,
+   "dy": 20.39,
    "ultimos_proventos": [
     {
      "data": "2026-12-11",
@@ -2255,13 +2255,13 @@
     "abaixo do VP"
    ],
    "preco_teto": 13.62,
-   "margem_teto_pct": 72.4,
+   "margem_teto_pct": 75.7,
    "teto_nome": "CDI líquido",
    "segmento": "Fiagro: CRA",
    "grupo": "Recebíveis do agro (CRA)",
    "vp_cota": 9.6,
-   "pvp": 0.82,
-   "dy_vs_cdi": 1.72
+   "pvp": 0.81,
+   "dy_vs_cdi": 1.76
   }
  ]
 }
