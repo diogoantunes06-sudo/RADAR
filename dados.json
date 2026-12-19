@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-18 21:44",
+ "atualizado_em": "2026-12-18 23:17",
  "selic": 13.75,
- "fonte_selic": "Banco Central",
+ "fonte_selic": "config.json",
  "cdi_liquido": 11.6,
  "premissas": {
   "bazin_dy_minimo_pct": 6,
